@@ -1,8 +1,8 @@
-# VocAI for Mac
+# VocAI
 
-VocAI writes down your calls, your side and theirs. It records your microphone and the sound of the call, and turns the speech into text on your own Mac.
+VocAI writes down your calls and meetings, your side and theirs. It records your microphone and the sound of the call, and turns the speech into text on your own Mac.
 
-**[Download for Mac](https://vocai.net/s/bio?p=github)**: macOS 15 or later, Apple silicon.
+**[Download for Mac](https://vocai.net/s/bio?p=github)**: macOS 15 or later, Apple silicon. iPhone and Android apps are on the way.
 
 ![A demo call in VocAI. They: "Sure, go ahead." You: "Thanks. So, the pilot. How does your team feel about it?" They: "They like the idea. My worry is the rollout."](demo-call.png)
 
